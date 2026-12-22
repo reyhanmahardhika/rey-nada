@@ -237,11 +237,12 @@
     .hero.page-screen{gap:4px;padding-top:clamp(32px,5vh,54px);padding-bottom:72px}
     .hero .intro{max-width:480px;margin:5px auto 8px;font-size:clamp(.82rem,2.9vw,.95rem);line-height:1.55}
     .hero-photo{width:min(100%,430px);height:clamp(210px,37vh,300px);margin:5px auto 0}
-    .profile-page{display:grid;grid-template-columns:minmax(0, .86fr) minmax(0,1fr);align-content:center;align-items:center;justify-items:stretch;gap:clamp(16px,5vw,42px);text-align:left!important;padding:clamp(44px,8vh,76px) clamp(22px,6vw,54px) 78px!important}
-    .profile-page.bride{grid-template-columns:minmax(0,1fr) minmax(0,.86fr)}
+    .profile-page{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-content:center;align-items:center;justify-items:stretch;gap:clamp(16px,5vw,42px);text-align:left!important;padding:clamp(44px,8vh,76px) clamp(22px,6vw,54px) 78px!important}
+    .profile-page.bride{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
     .profile-page.bride .profile-photo{grid-column:2;grid-row:1}
     .profile-page.bride .profile-copy{grid-column:1;grid-row:1}
-    .profile-photo{height:clamp(250px,43vh,390px);overflow:hidden;border:5px solid #fffafb;border-radius:48% 48% 24px 24px;outline:1px solid #c995a2;box-shadow:0 15px 32px #71495526,0 0 0 5px #fff8}
+    .profile-photo{position:relative;height:clamp(320px,55vh,500px);overflow:hidden;border:0;border-radius:0;outline:0;box-shadow:none;-webkit-mask-image:radial-gradient(ellipse 82% 90% at 50% 50%,#000 56%,transparent 100%);mask-image:radial-gradient(ellipse 82% 90% at 50% 50%,#000 56%,transparent 100%)}
+    .profile-photo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 82% 90% at 50% 50%,transparent 50%,#f8eef00d 66%,#f8eef0a8 100%);pointer-events:none}
     .profile-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%}
     .profile-copy h2{margin:10px 0;color:#684b54;font:clamp(1.5rem,5.6vw,2.3rem)/1.15 var(--serif);overflow-wrap:anywhere}
     .profile-copy p{color:#66585d;font-size:clamp(.83rem,2.7vw,.98rem);line-height:1.8}
@@ -291,8 +292,35 @@
     .closing-signature{margin-top:10px;color:#795460;font:clamp(1.45rem,5vw,1.9rem) var(--serif)}
     .closing-signature span{color:#b18454;font-style:italic;padding:0 5px}
     .closing-greeting{margin-top:4px;color:#806b72;font-size:.75rem}
-    @media(max-width:520px){.profile-page,.profile-page.bride{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:14px;padding-left:20px!important;padding-right:20px!important}.profile-page.bride .profile-photo{grid-column:2}.profile-page.bride .profile-copy{grid-column:1}.profile-photo{height:clamp(235px,38vh,315px);border-width:4px}.profile-copy h2{font-size:clamp(1.32rem,5vw,1.8rem)}.profile-copy p{font-size:.78rem}.profile-copy .section-tag{font-size:.56rem;letter-spacing:.13em}.gallery .photo-grid{grid-auto-rows:clamp(31px,5.5vh,45px);gap:6px}.event-venue-note{font-size:.7rem}}
-    @media(max-height:680px){.profile-photo{height:clamp(210px,39vh,275px)}.rsvp.page-screen{padding-top:28px!important}.guestbook-entries{max-height:115px}}
+    .closing.page-screen{position:absolute;isolation:isolate;justify-content:center;gap:clamp(10px,2vh,18px);padding:clamp(52px,9vh,96px) clamp(24px,7vw,72px) 90px;text-align:center}
+    .closing.page-screen::before{content:"";position:absolute;z-index:0;width:min(94vw,760px);height:min(84vh,760px);border:0;border-radius:50%;background:radial-gradient(ellipse at center,#fff9f9ed 0%,#fff8f8dc 48%,#fdf2f3b8 68%,transparent 100%);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);pointer-events:none}
+    .closing-mark{width:64px;height:64px;border-color:#c99aa5;background:radial-gradient(circle at 35% 28%,#fff,#f7e5e9 72%,#efd4da);color:#a46e7b;font-size:1.7rem}
+    .closing h2{max-width:590px;font-size:clamp(2rem,6vw,3rem);line-height:1.2}
+    .closing-copy{max-width:480px;font-size:clamp(1.02rem,3vw,1.2rem);line-height:1.8}
+    .closing-signature{margin-top:12px;font-size:clamp(1.55rem,4.6vw,2rem)}
+    .closing-greeting{margin-top:3px;font-size:.78rem;letter-spacing:.025em}
+    @media(max-width:520px){.closing.page-screen{gap:12px;padding:50px 24px 82px}.closing.page-screen::before{width:96vw;height:82vh}.closing h2{font-size:clamp(1.75rem,7vw,2.3rem)}.closing-copy{font-size:1rem;line-height:1.7}}
+    @media(max-width:520px){.profile-page{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:12px;padding-left:18px!important;padding-right:18px!important}.profile-page.bride{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:12px;padding-left:18px!important;padding-right:18px!important}.profile-page.bride .profile-photo{grid-column:2}.profile-page.bride .profile-copy{grid-column:1}.profile-photo{height:clamp(280px,51vh,390px)}.profile-copy h2{font-size:clamp(1.32rem,5vw,1.8rem)}.profile-copy p{font-size:.78rem}.profile-copy .section-tag{font-size:.56rem;letter-spacing:.13em}.gallery .photo-grid{grid-auto-rows:clamp(31px,5.5vh,45px);gap:6px}.event-venue-note{font-size:.7rem}}
+    /* Softly feather each portrait into the flower/photo background without a frame. */
+    .profile-photo{overflow:hidden;isolation:isolate;border-radius:46% 54% 37% 63% / 32% 42% 58% 68%}
+    .profile-photo img{position:relative;z-index:0;border-radius:inherit;mask-image:radial-gradient(ellipse 95% 94% at 50% 50%,#000 62%,#0009 76%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 95% 94% at 50% 50%,#000 62%,#0009 76%,transparent 100%)}
+    .profile-photo::after{z-index:1;border-radius:inherit;background:radial-gradient(ellipse 95% 94% at 50% 50%,transparent 52%,#f8eef022 75%,#f8eef09c 100%)}
+    .closing.page-screen>*{position:relative;z-index:1}
+    @media(max-height:680px){.rsvp.page-screen{padding-top:28px!important}.guestbook-entries{max-height:115px}}
+    .desktop-page-controls{display:none;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(68px + env(safe-area-inset-bottom));z-index:12;flex-direction:column;gap:8px}
+    .desktop-page-control{width:44px;height:44px;display:grid;place-items:center;border:1px solid #d7b8a0;border-radius:50%;background:linear-gradient(145deg,#fffafb,#f4e5e8);color:#81535f;font-size:1.25rem;line-height:1;box-shadow:0 7px 18px #7149552b;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+    .desktop-page-control:hover{transform:translateY(-2px);background:#fffafb;box-shadow:0 10px 22px #71495536}
+    .desktop-page-control:active{transform:translateY(0) scale(.96)}
+    .desktop-page-control:focus-visible,.music-toggle:focus-visible{outline:3px solid #b88794;outline-offset:3px}
+    .music-toggle{right:max(16px,env(safe-area-inset-right))!important;bottom:max(16px,env(safe-area-inset-bottom))!important}
+    html.cover-lock .desktop-page-controls{visibility:hidden;pointer-events:none}
+    @media(min-width:768px){.desktop-page-controls{display:flex}}
+    /* Calm, one-way page motion: no scale, 3D tilt, or child movement to read as a bounce. */
+    .page-screen{transform:translate3d(0,12px,0);transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .5s cubic-bezier(.22,.61,.36,1),visibility .5s;will-change:opacity,transform}
+    .page-screen.is-active,.page-screen.is-visible{transform:translate3d(0,0,0)}
+    .page-screen.is-visible>*:not(.page-ornament){animation:component-soft .32s ease-out both!important;animation-delay:0s!important}
+    @keyframes component-soft{from{opacity:.72}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.page-screen{transition-duration:.01ms!important}.page-screen.is-visible>*:not(.page-ornament){animation-duration:.01ms!important}}
 
   </style>
 </head>
@@ -358,7 +386,6 @@
     <header class="hero page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
       <span class="leaf one" aria-hidden="true">❧</span><span class="leaf two" aria-hidden="true">❧</span><span class="leaf three" aria-hidden="true">❧</span>
-      <div class="monogram" aria-label="Reyhan dan Nabila"><span class="monogram-letter">R</span><span class="monogram-amp">&amp;</span><span class="monogram-letter">N</span></div>
       <div class="eyebrow">Bismillahirrahmanirrahim</div>
       <h1>Reyhan<span>&amp;</span>Nabila</h1>
       <p class="intro">Assalamu’alaikum warahmatullahi wabarakatuh.<br>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.</p>
@@ -370,13 +397,13 @@
         <section class="content profile-page groom page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
       <div class="profile-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(3).jpeg" alt="Reyhan bersama Nabila di pegunungan"></div>
-      <div class="profile-copy"><div class="section-tag">Mempelai pria</div><h2>Reyhan Mahardhika</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putra dari<br><strong>Bapak [Nama Ayah Reyhan]</strong><br>&amp;<br><strong>Ibu [Nama Ibu Reyhan]</strong></p></div>
+      <div class="profile-copy"><div class="section-tag">Mempelai pria</div><h2>Reyhan Mahardhika</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putra dari<br><strong>Bapak Burhan Suhendra</strong><br>&amp;<br><strong>Ibu Laila</strong></p></div>
     </section>
 
     <section class="content profile-page bride page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
       <div class="profile-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(6).jpeg" alt="Nabila bersama Reyhan menikmati senja"></div>
-      <div class="profile-copy"><div class="section-tag">Mempelai perempuan</div><h2>Nabila Nahdah Gunawaan</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putri dari<br><strong>Bapak [Nama Ayah Nabila]</strong><br>&amp;<br><strong>Ibu [Nama Ibu Nabila]</strong></p></div>
+      <div class="profile-copy"><div class="section-tag">Mempelai perempuan</div><h2>Nabila Nahdah Gunawaan</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putri dari<br><strong>Almarhum Bapak Indra Gunawan</strong><br>&amp;<br><strong>Ibu Rostina Amir</strong></p></div>
     </section>
 
     <section class="content prayer page-screen">
@@ -453,6 +480,7 @@
         <div class="guestbook-board-head"><strong>Doa dan ucapan</strong><span id="guestbookCount">0 ucapan</span></div>
         <div class="guestbook-entries" id="guestbookEntries" aria-live="polite"></div>
       </section>
+    </section>
 
     <section class="content closing page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
@@ -468,6 +496,10 @@
     <img id="dialogPhoto" alt="">
     <div class="dialog-caption"><span id="dialogCaption"></span><button id="closePhoto" type="button">Tutup ✕</button></div>
   </dialog>
+  <nav class="desktop-page-controls" aria-label="Navigasi halaman undangan">
+    <button class="desktop-page-control" id="pageUp" type="button" aria-label="Halaman sebelumnya" title="Halaman sebelumnya">↑</button>
+    <button class="desktop-page-control" id="pageDown" type="button" aria-label="Halaman berikutnya" title="Halaman berikutnya">↓</button>
+  </nav>
   <audio id="inviteAudio" src="song.mp3" preload="auto" loop></audio>
   <button class="pill music-toggle" id="musicToggle" type="button" aria-label="Putar musik">♫ <span id="musicLabel">Putar Musik</span></button>
   <script>
@@ -564,14 +596,21 @@
         transitionLocked = false;
       }, 600);
     }
+    document.getElementById('pageUp').addEventListener('click', () => changeScreen(-1));
+    document.getElementById('pageDown').addEventListener('click', () => changeScreen(1));
     stage.addEventListener('wheel', event => {
       event.preventDefault();
+      if (transitionLocked) {
+        accumulatedWheel = 0;
+        window.clearTimeout(wheelTimer);
+        return;
+      }
       accumulatedWheel += event.deltaY;
       window.clearTimeout(wheelTimer);
       wheelTimer = window.setTimeout(() => {
-        if (Math.abs(accumulatedWheel) > 24) changeScreen(accumulatedWheel > 0 ? 1 : -1);
+        if (Math.abs(accumulatedWheel) > 55) changeScreen(accumulatedWheel > 0 ? 1 : -1);
         accumulatedWheel = 0;
-      }, 55);
+      }, 90);
     }, {passive:false});
     let touchStartY = null;
     stage.addEventListener('touchstart', event => { touchStartY = event.changedTouches[0]?.clientY ?? null; }, {passive:true});
@@ -683,6 +722,9 @@
       }
     });
     inviteAudio.addEventListener('ended', () => updateMusicButton(false));
+    inviteAudio.addEventListener('play', () => updateMusicButton(true));
+    inviteAudio.addEventListener('pause', () => updateMusicButton(false));
+    inviteAudio.addEventListener('error', () => updateMusicButton(false));
   </script>
 </body>
 </html>
