@@ -1,0 +1,11 @@
+{
+  "name": "reyhan-nabila-wedding-invitation",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
+  }
+}
