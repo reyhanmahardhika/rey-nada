@@ -233,6 +233,67 @@
     @keyframes component-arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
     .hero .monogram{width:62px;height:62px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;gap:3px;border:1px solid #b78b73;outline:1px solid #fff9;outline-offset:3px;border-radius:50%;background:linear-gradient(145deg,#fffdf8,#f5e3e6 68%,#ead0d6);color:#633f49;font:1.32rem/1 var(--serif);letter-spacing:.02em;box-shadow:0 8px 20px #71495529,inset 0 0 0 4px #fff8}
     .hero .monogram-amp{font-size:.78em;font-style:italic;color:#a87948;padding:0 1px}
+
+    .hero.page-screen{gap:4px;padding-top:clamp(32px,5vh,54px);padding-bottom:72px}
+    .hero .intro{max-width:480px;margin:5px auto 8px;font-size:clamp(.82rem,2.9vw,.95rem);line-height:1.55}
+    .hero-photo{width:min(100%,430px);height:clamp(210px,37vh,300px);margin:5px auto 0}
+    .profile-page{display:grid;grid-template-columns:minmax(0, .86fr) minmax(0,1fr);align-content:center;align-items:center;justify-items:stretch;gap:clamp(16px,5vw,42px);text-align:left!important;padding:clamp(44px,8vh,76px) clamp(22px,6vw,54px) 78px!important}
+    .profile-page.bride{grid-template-columns:minmax(0,1fr) minmax(0,.86fr)}
+    .profile-page.bride .profile-photo{grid-column:2;grid-row:1}
+    .profile-page.bride .profile-copy{grid-column:1;grid-row:1}
+    .profile-photo{height:clamp(250px,43vh,390px);overflow:hidden;border:5px solid #fffafb;border-radius:48% 48% 24px 24px;outline:1px solid #c995a2;box-shadow:0 15px 32px #71495526,0 0 0 5px #fff8}
+    .profile-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+    .profile-copy h2{margin:10px 0;color:#684b54;font:clamp(1.5rem,5.6vw,2.3rem)/1.15 var(--serif);overflow-wrap:anywhere}
+    .profile-copy p{color:#66585d;font-size:clamp(.83rem,2.7vw,.98rem);line-height:1.8}
+    .profile-copy strong{font-family:var(--serif);font-weight:500;color:#795460}
+    .profile-rule{color:#b88794;letter-spacing:.3em;margin:14px 0}
+    .events.page-screen{gap:10px;padding-top:clamp(34px,5vh,55px);padding-bottom:74px}
+    .event-date-line{margin:6px 0;color:#704c58;font:clamp(1.25rem,4.6vw,1.7rem) var(--serif)}
+    .event-date-line span{padding:0 5px;color:#b18454}
+    .events .countdown{margin:4px auto 5px;gap:8px}
+    .events .countdown>div{min-width:clamp(58px,16vw,76px);padding:9px 6px}
+    .events .countdown strong{font-size:clamp(1.1rem,4vw,1.5rem)}
+    .events .event-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px;width:100%;gap:10px;margin:4px auto}
+    .events .event-card{padding:14px 8px;border-radius:16px}
+    .events .event-card h3{font-size:clamp(1rem,3.8vw,1.3rem)}
+    .events .event-card .when{margin:3px 0 0;color:#8b747a;font-size:.66rem}
+    .event-venue-note{margin:2px 0;color:#76636b;font-size:.78rem;letter-spacing:.03em}
+    .gallery .photo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(34px,6vh,52px);gap:7px;width:min(100%,620px);margin:14px auto 0}
+    .gallery .photo-shot{height:auto!important;min-width:0;grid-column:span 2;grid-row:span 3;padding:0!important;border:0!important;outline:0!important;border-radius:38% 10px 34% 10px;background:transparent!important;box-shadow:0 5px 14px #71495520!important;overflow:hidden}
+    .gallery .photo-shot:nth-child(1){grid-column:span 4;grid-row:span 4;border-radius:18px 48% 14px 34%}
+    .gallery .photo-shot:nth-child(2){grid-column:span 2;grid-row:span 3;border-radius:42% 15px 36% 12px}
+    .gallery .photo-shot:nth-child(3){grid-column:span 2;grid-row:span 3;border-radius:14px 38% 12px 32%}
+    .gallery .photo-shot:nth-child(4){grid-column:span 2;grid-row:span 3;border-radius:34% 12px 38% 15px}
+    .gallery .photo-shot:nth-child(5){grid-column:span 2;grid-row:span 3;border-radius:12px 36% 14px 40%}
+    .gallery .photo-shot:nth-child(6){grid-column:span 2;grid-row:span 3;border-radius:40% 14px 34% 12px}
+    .gallery .photo-shot img{width:100%;height:100%;object-fit:cover;border-radius:inherit;transition:transform .4s ease,filter .3s}
+    .gallery .photo-shot:hover img,.gallery .photo-shot:focus-visible img{transform:scale(1.045);filter:saturate(1.08)}
+    .rsvp.page-screen{justify-content:flex-start;gap:7px;padding:clamp(34px,5vh,54px) clamp(18px,5vw,40px) max(40px,env(safe-area-inset-bottom))!important}
+    .rsvp.page-screen h2{margin:2px 0;font-size:clamp(1.45rem,5vw,2rem)}
+    .guestbook-form{gap:6px;padding:9px 11px;border-radius:15px}
+    .guestbook-field{font-size:.7rem;gap:3px}
+    .guestbook-field input{min-height:36px;padding:7px 9px;font-size:.82rem}
+    .guestbook-field textarea{min-height:43px;max-height:62px;padding:7px 9px;font-size:.82rem}
+    .guestbook-submit{min-height:35px;padding:6px 18px}
+    .guestbook-status{font-size:.61rem}
+    .guestbook-board{padding:8px 11px;border-radius:15px}
+    .guestbook-board-head{font-size:.9rem}
+    .guestbook-board-head span{font-size:.63rem}
+    .guestbook-entries{max-height:clamp(125px,20vh,175px);scrollbar-width:none}
+    .guestbook-entries::-webkit-scrollbar{display:none}
+    .guestbook-entry{padding:4px 0;font-size:.69rem!important;line-height:1.32!important}
+    .guestbook-entry strong{font-size:.79rem!important}
+    .guestbook-entry p{margin:2px 0 0}
+    .closing.page-screen{gap:12px;padding:clamp(42px,8vh,76px) 28px 82px}
+    .closing-mark{display:grid;place-items:center;width:54px;height:54px;border:1px solid #c99aa5;border-radius:50%;color:#a46e7b;background:#fff8fa;font-size:1.5rem;box-shadow:0 8px 20px #71495520}
+    .closing h2{max-width:520px;margin:0;color:#684b54;font:clamp(1.8rem,6.4vw,2.65rem)/1.25 var(--serif)}
+    .closing-copy{max-width:440px;margin:2px auto;color:#66585d;font:italic clamp(.98rem,3.2vw,1.15rem)/1.75 var(--serif)}
+    .closing-signature{margin-top:10px;color:#795460;font:clamp(1.45rem,5vw,1.9rem) var(--serif)}
+    .closing-signature span{color:#b18454;font-style:italic;padding:0 5px}
+    .closing-greeting{margin-top:4px;color:#806b72;font-size:.75rem}
+    @media(max-width:520px){.profile-page,.profile-page.bride{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:14px;padding-left:20px!important;padding-right:20px!important}.profile-page.bride .profile-photo{grid-column:2}.profile-page.bride .profile-copy{grid-column:1}.profile-photo{height:clamp(235px,38vh,315px);border-width:4px}.profile-copy h2{font-size:clamp(1.32rem,5vw,1.8rem)}.profile-copy p{font-size:.78rem}.profile-copy .section-tag{font-size:.56rem;letter-spacing:.13em}.gallery .photo-grid{grid-auto-rows:clamp(31px,5.5vh,45px);gap:6px}.event-venue-note{font-size:.7rem}}
+    @media(max-height:680px){.profile-photo{height:clamp(210px,39vh,275px)}.rsvp.page-screen{padding-top:28px!important}.guestbook-entries{max-height:115px}}
+
   </style>
 </head>
 <body>
@@ -285,7 +346,6 @@
           <div class="eyebrow">Undangan Pernikahan</div>
           <h1>Reyhan <span>&amp;</span><br>Nabila</h1>
           <div class="cover-divider" aria-hidden="true"><i></i><span>✦</span><i></i></div>
-          <p class="cover-date">Minggu, 7 Mei 2028 <span>·</span> Medan</p>
         </div>
       </div>
       <button class="open-btn" id="openInvite" type="button">Buka Undangan <span aria-hidden="true">↓</span></button>
@@ -301,24 +361,22 @@
       <div class="monogram" aria-label="Reyhan dan Nabila"><span class="monogram-letter">R</span><span class="monogram-amp">&amp;</span><span class="monogram-letter">N</span></div>
       <div class="eyebrow">Bismillahirrahmanirrahim</div>
       <h1>Reyhan<span>&amp;</span>Nabila</h1>
-      <figure class="hero-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(4).jpeg" alt="Reyhan dan Nabila menikmati suasana senja bersama"></figure>
       <p class="intro">Assalamu’alaikum warahmatullahi wabarakatuh.<br>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.</p>
-      <div class="date-line">Minggu · 7 Mei 2028</div>
-      <div class="countdown" aria-label="Hitung mundur menuju hari pernikahan">
-        <div><strong id="days">—</strong><span>Hari</span></div><div><strong id="hours">—</strong><span>Jam</span></div><div><strong id="minutes">—</strong><span>Menit</span></div><div><strong id="seconds">—</strong><span>Detik</span></div>
-      </div>
+      <figure class="hero-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(4).jpeg" alt="Reyhan dan Nabila menikmati suasana senja bersama"></figure>
       <div class="cover-return-hint">Geser ke atas untuk kembali ke sampul</div>
-      <div class="scroll-hint">Scroll ke bawah untuk lanjut · ↓</div>
+      <div class="scroll-hint">Geser ke atas untuk lanjut · ↑</div>
     </header>
 
-    <section class="content couple page-screen">
+        <section class="content profile-page groom page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
-      <div class="section-tag">Kedua mempelai</div>
-      <h2>Dengan memohon doa restu</h2>
-      <div class="couple-names">Reyhan Mahardhika<span class="amp">&amp;</span>Nabila Nahdah Gunawaan</div>
-      <p class="copy"><strong>Reyhan Mahardhika</strong><br>Putra dari Bapak [Nama Ayah Reyhan] &amp; Ibu [Nama Ibu Reyhan]</p>
-      <div class="ornament">&amp;</div>
-      <p class="copy"><strong>Nabila Nahdah Gunawaan</strong><br>Putri dari Bapak [Nama Ayah Nabila] &amp; Ibu [Nama Ibu Nabila]</p>
+      <div class="profile-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(3).jpeg" alt="Reyhan bersama Nabila di pegunungan"></div>
+      <div class="profile-copy"><div class="section-tag">Mempelai pria</div><h2>Reyhan Mahardhika</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putra dari<br><strong>Bapak [Nama Ayah Reyhan]</strong><br>&amp;<br><strong>Ibu [Nama Ibu Reyhan]</strong></p></div>
+    </section>
+
+    <section class="content profile-page bride page-screen">
+      <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+      <div class="profile-photo"><img src="photos/WhatsApp%20Image%202026-12-22%20at%2013.13.01%20(6).jpeg" alt="Nabila bersama Reyhan menikmati senja"></div>
+      <div class="profile-copy"><div class="section-tag">Mempelai perempuan</div><h2>Nabila Nahdah Gunawaan</h2><div class="profile-rule" aria-hidden="true">✦</div><p>Putri dari<br><strong>Bapak [Nama Ayah Nabila]</strong><br>&amp;<br><strong>Ibu [Nama Ibu Nabila]</strong></p></div>
     </section>
 
     <section class="content prayer page-screen">
@@ -331,6 +389,20 @@
         <p class="prayer-meaning">“Semoga Allah memberkahimu, melimpahkan berkah kepadamu, dan menghimpun kalian berdua dalam kebaikan.”</p>
       </blockquote>
       <p class="prayer-source">HR. Abu Dawud no. 2130, dari Abu Hurairah r.a. · <a href="https://sunnah.com/abudawud:2130" target="_blank" rel="noopener">Lihat sumber hadis</a></p>
+    </section>
+
+    <section class="content events page-screen">
+      <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+      <div class="section-tag">Save the date</div>
+      <h2>Hari bahagia kami</h2>
+      <p class="copy">Dengan penuh syukur, kami menantikan kebersamaan Anda.</p>
+      <div class="event-date-line">Minggu, 7 Mei 2028 <span>·</span> Medan</div>
+      <div class="countdown" aria-label="Hitung mundur menuju hari pernikahan"><div><strong id="days">—</strong><span>Hari</span></div><div><strong id="hours">—</strong><span>Jam</span></div><div><strong id="minutes">—</strong><span>Menit</span></div><div><strong id="seconds">—</strong><span>Detik</span></div></div>
+      <div class="event-grid">
+        <article class="event-card"><div class="section-tag">Akad nikah</div><h3>08.00 WIB</h3><p class="when">Waktu contoh</p></article>
+        <article class="event-card"><div class="section-tag">Resepsi</div><h3>11.00–14.00 WIB</h3><p class="when">Waktu contoh</p></article>
+      </div>
+      <p class="event-venue-note">Aula Sri Deli · Gedung Keuangan Negara Medan</p>
     </section>
 
     <section class="content gallery page-screen">
@@ -348,18 +420,6 @@
       </div>
     </section>
 
-    <section class="content events page-screen">
-      <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
-      <div class="section-tag">Waktu acara</div>
-      <h2>Akad dan resepsi</h2>
-      <p class="copy">Insyaallah akan diselenggarakan pada:</p>
-      <div class="event-grid">
-        <article class="event-card event-date"><div class="section-tag">Hari &amp; tanggal</div><h3>Minggu, 7 Mei 2028</h3></article>
-        <article class="event-card"><div class="section-tag">Akad nikah</div><h3>08.00 WIB</h3><p class="when">Waktu contoh sementara</p></article>
-        <article class="event-card"><div class="section-tag">Resepsi</div><h3>11.00–14.00 WIB</h3><p class="when">Waktu contoh sementara</p></article>
-      </div>
-    </section>
-
     <section class="content place page-screen">
       <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
       <div class="section-tag">Tempat acara</div>
@@ -370,19 +430,19 @@
     <section class="content gifts page-screen">
       <div class="section-tag">Tanda kasih</div>
       <h2>Kado pernikahan</h2>
-      <p class="gift-intro">Doa dan kehadiran Anda adalah hadiah yang paling berarti bagi kami. Jika berkenan berbagi tanda kasih, berikut pilihan yang dapat digunakan.</p>
+      <p class="gift-intro">Doa dan kehadiran Anda telah menjadi hadiah yang sangat berarti bagi kami. Informasi berikut kami sediakan bagi yang ingin mengirimkan tanda kasih.</p>
       <div class="gift-account-grid">
-        <article class="gift-card"><span class="gift-label">Transfer rekening</span><h3>[Nama Bank 1]</h3><strong class="account-number">0000 0000 0000</strong><p>a.n. Reyhan Mahardhika</p></article>
-        <article class="gift-card"><span class="gift-label">Transfer rekening</span><h3>[Nama Bank 2]</h3><strong class="account-number">0000 0000 0000</strong><p>a.n. Nabila Nahdah Gunawaan</p></article>
+        <article class="gift-card"><span class="gift-label">Transfer rekening</span><h3>Bank Permata</h3><strong class="account-number">Nomor rekening menyusul</strong><p>a.n. Nabila Nahdah</p></article>
+        <article class="gift-card"><span class="gift-label">Transfer rekening</span><h3>BCA</h3><strong class="account-number">Nomor rekening menyusul</strong><p>a.n. Nabila Nahdah</p></article>
       </div>
-      <article class="gift-card gift-delivery"><span class="gift-label">Pengiriman kado</span><strong>Reyhan &amp; Nabila</strong><p>[Nama penerima]<br>[Alamat lengkap pengiriman]<br>Medan, Sumatera Utara</p></article>
+      <article class="gift-card gift-delivery"><span class="gift-label">Pengiriman kado</span><strong>Nabila Nahdah</strong><p>[Alamat lengkap pengiriman]<br>Medan, Sumatera Utara</p></article>
       <p class="gift-thanks">Dengan tulus, terima kasih atas perhatian, doa, dan kasih sayang yang Anda berikan. Semoga setiap kebaikan kembali kepada Anda dalam keberkahan, ketenteraman, dan kebahagiaan.</p>
     </section>
 
     <section class="content rsvp page-screen" id="rsvp">
       <div class="section-tag">Buku tamu</div>
       <h2>Sampaikan doa dan ucapan</h2>
-      <p class="guestbook-intro">Tuliskan nama dan doa terbaik untuk Reyhan &amp; Nabila.</p>
+      <p class="guestbook-intro">Kami akan bahagia membaca doa dan ucapan dari Anda.</p>
       <form class="guestbook-form" id="guestbookForm">
         <label class="guestbook-field">Nama<input id="guestName" name="name" type="text" maxlength="60" autocomplete="name" placeholder="Nama Anda" required></label>
         <label class="guestbook-field">Doa dan ucapan<textarea id="guestMessage" name="message" rows="2" maxlength="400" placeholder="Tuliskan doa dan ucapan Anda" required></textarea></label>
@@ -393,15 +453,15 @@
         <div class="guestbook-board-head"><strong>Doa dan ucapan</strong><span id="guestbookCount">0 ucapan</span></div>
         <div class="guestbook-entries" id="guestbookEntries" aria-live="polite"></div>
       </section>
-      <script type="application/json" id="guestbookSeedData">
-        [
-          {"name":"Keluarga Reyhan · Contoh","message":"Semoga Reyhan dan Nabila selalu saling menguatkan, dipenuhi kasih sayang, dan menjadi keluarga yang sakinah, mawaddah, warahmah."},
-          {"name":"Sahabat Nabila · Contoh","message":"Selamat menempuh hidup baru! Semoga hari-hari kalian selalu hangat, penuh tawa, dan diberkahi Allah."},
-          {"name":"Teman Reyhan · Contoh","message":"Barakallahu laka wa baraka alaika. Semoga cinta kalian tumbuh semakin kuat dalam setiap perjalanan."},
-          {"name":"Keluarga Nabila · Contoh","message":"Doa terbaik untuk kedua mempelai. Semoga rumah tangganya menjadi tempat pulang yang teduh dan penuh kebahagiaan."}
-        ]
-      </script>
-      <p class="rsvp-note">Atas doa dan restunya, kami mengucapkan terima kasih.<br>Wassalamu’alaikum warahmatullahi wabarakatuh.</p>
+
+    <section class="content closing page-screen">
+      <div class="page-ornament" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+      <div class="section-tag">Dengan penuh syukur</div>
+      <div class="closing-mark" aria-hidden="true">♡</div>
+      <h2>Terima kasih telah menjadi bagian dari hari bahagia kami.</h2>
+      <p class="closing-copy">Semoga kasih yang tumbuh dalam doa selalu menemukan jalan pulang dalam ketenangan, dan setiap kebaikan menyertai langkah kita.</p>
+      <div class="closing-signature">Reyhan <span>&amp;</span> Nabila</div>
+      <div class="closing-greeting">Wassalamu’alaikum warahmatullahi wabarakatuh.</div>
     </section>
   </main>
   <dialog class="photo-dialog" id="photoDialog" aria-label="Foto pasangan">
@@ -468,7 +528,7 @@
     function updateBackgroundPhoto(screenIndex) {
       const nextPhotoLayer = 1 - activePhotoLayer;
       const nextLayer = weddingPhotoLayers[nextPhotoLayer];
-      nextLayer.style.backgroundImage = `url("${screenBackgroundPhotos[screenIndex]}")`;
+      nextLayer.style.backgroundImage = `url("${screenBackgroundPhotos[screenIndex % screenBackgroundPhotos.length]}")`;
       nextLayer.classList.add('is-current');
       weddingPhotoLayers[activePhotoLayer].classList.remove('is-current');
       activePhotoLayer = nextPhotoLayer;
